@@ -23,6 +23,10 @@ UIKit을 이용하여 제작되었고, 현재 앱스토어에 배포중입니다
 
 ## Architecture
 
+<div align="center">
+
 <img width="769" alt="Private User Image (1)" src="https://github.com/HG-SONG/WeatherChaser/assets/88966578/ee142fcb-0410-4d79-8add-34ac9ac00835">
+
+</div>
 
 
