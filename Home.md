@@ -20,3 +20,5 @@ UIKit을 이용하여 제작되었고, 현재 앱스토어에 배포중입니다
 
 ### Weahter-Chaser Ver 1.0
 </div>
+
+## [Architecture](https://github.com/HG-SONG/WeatherChaser/wiki/Architecture)
